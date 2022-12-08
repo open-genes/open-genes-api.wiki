@@ -3,12 +3,6 @@
 **Task:**
 > Get a list of genes associated with a disease "Lipodystrophy, familial partial", output their HGNCs
 
-On Mac, you can install JQ using Homebrew. To install JQ using Homebrew, run the following command:
-
-```bash
-brew install jq
-```
-
 ## JavaScript
 
 ```js
