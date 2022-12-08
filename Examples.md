@@ -11,11 +11,8 @@ xhr.open('GET', 'https://open-genes.com/api/gene/search?byDiseases=43');
 xhr.send();
 
 xhr.onload = function() {
-    // get the response data
     let responseData = JSON.parse(xhr.response);
 
-    // do something with the response data
-    // e.g. loop through the response data and log the gene names
     responseData.forEach(gene => {
         console.log(gene.symbol);
     });
