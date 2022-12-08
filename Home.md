@@ -1,6 +1,4 @@
-Welcome to Open Genes API wiki!
+# Open Genes API wiki
 
-Welcome to Open Genes API wiki!
-
-* [Documentation](/api-documentation)
-* [Examples](/examples)
+* [Documentation](https://github.com/open-genes/open-genes-api/wiki//api-documentation)
+* [Examples](https://github.com/open-genes/open-genes-api/wiki//examples)
