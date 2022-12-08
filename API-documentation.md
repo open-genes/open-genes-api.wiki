@@ -1,0 +1,3 @@
+https://open-genes.com/api/docs#
+
+Open Genes website has an interactive documentation Swagger page that provides information on **Open Genes API** (Application Programming Interface). This page contains details about the API endpoints and how to use them, as well as sample code and examples of how to use the API. It also includes an interactive console which allows developers to test out the API and view the responses in real-time. This page is a helpful resource for developers looking to integrate **Open Genes API** into their projects as well as for biologists who want to get specific data from **Open Genes biological database**.
