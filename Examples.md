@@ -1,38 +1,21 @@
 # Basic examples
 
 **Task:**
-> Get a list of genes associated with a disease "Lipodystrophy, familial partial"
+> Get a list of genes associated with a disease "Lipodystrophy, familial partial", output their HGNCs
+
+On Mac, you can install JQ using Homebrew. To install JQ using Homebrew, run the following command:
+
+```bash
+brew install jq
+```
 
 ## JavaScript
 
-```
-let xhr = new XMLHttpRequest();
-xhr.open('GET', 'https://open-genes.com/api/gene/search?byDiseases=43');
-xhr.send();
-
-xhr.onload = function() {
-    let responseData = JSON.parse(xhr.response);
-
-    responseData.forEach(gene => {
-        console.log(gene.symbol);
-    });
-}
-```
-
-```
-fetch("https://open-genes.com/api/gene/search?byDiseases=43",
-  {
-    "headers": {
-      "accept": "application/json",
-      "content-type": "application/json",
-      "sec-fetch-site": "same-origin"
-    },
-    "method": "GET",
-    "mode": "cors"
-  })
+```js
+fetch('https://open-genes.com/api/gene/search?byDiseases=43', {})
   .then(response => response.json())
   .then(data => {
-    data.forEach(gene => {
+    data.items.forEach(gene => {
       console.log(gene.symbol);
     });
   });
@@ -40,7 +23,7 @@ fetch("https://open-genes.com/api/gene/search?byDiseases=43",
 
 ## Python
 
-```
+```python
 import requests
 
 result = requests.get("https://open-genes.com/api/gene/search").json()
@@ -50,7 +33,7 @@ for item in result['items']:
 
 ## R
 
-```
+```r
 install.packages("httr")
 library(httr)
 
@@ -65,4 +48,17 @@ res_json <- content(res, "parsed")
 for (i in 1:length(res_json$items)) {
   print(res_json$items[[i]]$gene$symbol)
 }
+```
+
+## Bash (using CURL and JQ)
+
+```bash
+curl -X GET "https://open-genes.com/api/gene/search?byDiseases=43" | jq '.items[].symbol'
+
+```
+
+On Linux, you can install JQ using your package manager, such as apt-get or yum. For example, on Ubuntu you can run the following command to install JQ:
+
+```bash
+sudo apt-get install jq
 ```
