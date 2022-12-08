@@ -57,8 +57,17 @@ curl -X GET "https://open-genes.com/api/gene/search?byDiseases=43" | jq '.items[
 
 ```
 
-On Linux, you can install JQ using your package manager, such as apt-get or yum. For example, on Ubuntu you can run the following command to install JQ:
+Note that JQ command-line tool for JSON processing is not a part of Bash. 
+
+On Linux you can install JQ using your package manager, such as apt-get or yum. <br>
+For example, on Ubuntu you can run the following command to install JQ:
 
 ```bash
 sudo apt-get install jq
+```
+
+On Mac, you can install JQ using Homebrew. To install JQ using Homebrew, run the following command:
+
+```bash
+brew install jq
 ```
