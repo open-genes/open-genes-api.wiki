@@ -20,7 +20,7 @@ fetch('https://open-genes.com/api/gene/search?byDiseases=43', {})
 ```python
 import requests
 
-result = requests.get("https://open-genes.com/api/gene/search").json()
+result = requests.get("https://open-genes.com/api/gene/search?byDiseases=43").json()
 for item in result['items']:
     print(item['gene']['symbol'])
 ```
